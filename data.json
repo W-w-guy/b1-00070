@@ -1,0 +1,130 @@
+[
+ {
+  "code": "SY-6-101",
+  "name": "双动和面机",
+  "cat": "和面设备",
+  "spec": "和面量 25 kg/次",
+  "price_fen": 386000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-102",
+  "name": "螺旋和面机",
+  "cat": "和面设备",
+  "spec": "和面量 50 kg/次",
+  "price_fen": 528000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-103",
+  "name": "高速搅拌机",
+  "cat": "和面设备",
+  "spec": "容量 40 L",
+  "price_fen": 246000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-104",
+  "name": "压面机",
+  "cat": "和面设备",
+  "spec": "压辊宽度 520 mm",
+  "price_fen": 312000,
+  "on_sale": false
+ },
+ {
+  "code": "SY-6-105",
+  "name": "全自动面包成型机",
+  "cat": "成型设备",
+  "spec": "产能 3000 个/h",
+  "price_fen": 862000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-106",
+  "name": "月饼成型机",
+  "cat": "成型设备",
+  "spec": "产能 1800 只/h",
+  "price_fen": 594000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-107",
+  "name": "包子机",
+  "cat": "成型设备",
+  "spec": "产能 2400 个/h",
+  "price_fen": 668000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-108",
+  "name": "饺子机",
+  "cat": "成型设备",
+  "spec": "产能 3600 只/h",
+  "price_fen": 742000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-109",
+  "name": "旋转烤炉",
+  "cat": "烘烤设备",
+  "spec": "炉膛 32 层",
+  "price_fen": 968000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-110",
+  "name": "醒发箱",
+  "cat": "烘烤设备",
+  "spec": "容量 24 盘",
+  "price_fen": 278000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-111",
+  "name": "隧道烤炉",
+  "cat": "烘烤设备",
+  "spec": "炉长 12 m",
+  "price_fen": 1860000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-112",
+  "name": "热风循环炉",
+  "cat": "烘烤设备",
+  "spec": "炉膛 6 盘",
+  "price_fen": 356000,
+  "on_sale": false
+ },
+ {
+  "code": "SY-6-113",
+  "name": "枕式包装机",
+  "cat": "包装设备",
+  "spec": "袋长 60~300 mm",
+  "price_fen": 588000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-114",
+  "name": "全自动封口机",
+  "cat": "包装设备",
+  "spec": "封口宽度 12 mm",
+  "price_fen": 168000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-115",
+  "name": "喷码输送带",
+  "cat": "包装设备",
+  "spec": "带宽 400 mm",
+  "price_fen": 96000,
+  "on_sale": true
+ },
+ {
+  "code": "SY-6-116",
+  "name": "面包切片机",
+  "cat": "包装设备",
+  "spec": "切片厚度 12 mm",
+  "price_fen": 214000,
+  "on_sale": false
+ }
+]
